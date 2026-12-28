@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>DieKuhnerts@Südafrika</title>
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#151122);--ink:light-dark(#241a38,#f3eefb);--soft:light-dark(#5b5070,#bdb2d2);--lilac:light-dark(#e1f2fb,#1d2d42);--line:light-dark(#d9cde8,#40355c);--sky:#86cdf0;--link:light-dark(#0a6590,#86cdf0);--sea:light-dark(#d3ebef,#17404c);--vine:light-dark(#e0ecc8,#38481f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{font-size:max(16px,min(1.06vw,2svh));scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:clamp(38px,6.4vw,max(82px,min(4.7vw,9svh)));text-transform:uppercase}h3{font-size:1.875rem}
+.scene{position:relative;overflow:hidden;height:var(--h);--w:max(100vw,calc(var(--h)*var(--r)));--ih:calc(var(--w)/var(--r));--oy:calc((var(--h) - var(--ih))*var(--y,.5))}
+.scene>img{position:absolute;top:var(--oy);height:var(--ih);width:var(--w);max-width:none;left:calc((100vw - var(--w))*var(--x))}
+.scene>:is(h1,h2){position:absolute;left:0;right:0;text-align:center;text-transform:uppercase;line-height:1;white-space:nowrap}
+.pop{display:block;width:100%;height:100%;padding:0;border:0;background:none;overflow:hidden;cursor:zoom-in}.pop img{transition:scale .5s}.pop:hover img{scale:1.06}
+@keyframes rise{from{translate:0 45%}to{translate:0 0}}@keyframes zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+@supports(animation-timeline:view()){.pop img,.split .pics img{animation:zoom linear both;animation-timeline:view()}.scene>h2{animation:rise linear both;animation-timeline:view();animation-range:entry 20% cover 48%}}
+p{margin:0;max-width:62ch}img{display:block;width:100%;object-fit:cover}a{color:var(--link)}
+.w{padding-inline:max(16px,4vw)}
+.day{font:700 1.125rem/1.4 Figtree,system-ui,sans-serif;color:var(--link)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{--h:max(540px,calc(100svh - 58px));--r:1.504;--x:.5;--y:.24;color:#fff;background:#3f6d96}
+header::after{content:"";position:absolute;inset:62% 0 0;background:linear-gradient(#0a1c1400,#0a1c14b8 75%)}
+h1{--f:min(13.6vw,21svh);top:calc(var(--oy) + var(--ih)*.33 - var(--f)*1.03);font-size:var(--f);color:#fff;text-align:left!important;padding-left:max(16px,4vw)}
+.meta{position:absolute;z-index:1;inset:auto 0 0;padding-block:0 32px;display:flex;justify-content:space-between;align-items:end;gap:24px}
+.meta p{font-size:clamp(17px,1.8vw,1.375rem);line-height:1.4;max-width:38ch;font-weight:500}.meta p b{display:block;font:400 clamp(26px,3.2vw,max(42px,2.5vw))/1.15 Anton,Impact,sans-serif;margin-bottom:6px}
+#cd{order:2;flex:none;font-weight:700;font-size:1rem;line-height:1.3;text-align:right;white-space:nowrap}#cd b{display:block;font:400 clamp(64px,8vw,7rem)/1.08 Anton,Impact,sans-serif}
+@media(max-width:640px){header{--x:.38}h1{--f:23vw}.meta{padding-bottom:20px;gap:14px}#cd{font-size:0.875rem}}
+nav{position:sticky;top:0;z-index:5;background:#241a38;color:#fff}
+nav .w{display:flex;gap:6px}
+nav button{font:400 1.25rem Anton,Impact,sans-serif;background:none;border:0;color:inherit;padding:0 18px;height:56px;cursor:pointer;border-bottom:5px solid transparent}
+nav button[aria-selected=true]{border-color:var(--sky);color:var(--sky)}
+</style>
+<header class="scene"><img src="hero.jpg" alt="Klippen, Golfgrün und türkisblaues Meer am Pinnacle Point bei Sonne"><h1 aria-label="Südafrika 2027">Südafrika</h1>
+<div class="meta w"><div id="cd"></div><p><b>DieKuhnerts@Südafrika</b>27. Januar bis 8. Februar 2027, zwischen Weinbergen, Löwen und Meer.</p></div></header>
+<nav><div class="w" role="tablist" aria-label="Bereiche">
+<button role="tab" id="t-plan" aria-controls="p-plan" aria-selected="true">Reiseplan</button>
+<button role="tab" id="t-kosten" aria-controls="p-kosten" aria-selected="false" tabindex="-1">Kosten</button></div></nav>
+
+<main id="p-plan" role="tabpanel" aria-labelledby="t-plan">
+<style>
+.glance{padding-block:56px 64px}.glance .w{margin-bottom:26px}
+.cal{display:flex;gap:4px;height:clamp(340px,40vw,max(500px,58svh))}
+.cal a{flex:1 1 0;position:relative;overflow:hidden;color:#fff;text-decoration:none;background:#2c1b48;transition:flex-grow .45s cubic-bezier(.2,.8,.2,1);border-bottom:10px solid var(--c,#a48fc4)}
+.cal a:hover,.cal a:focus-visible{flex-grow:4}.cal:not(:hover,:focus-within) .hi{flex-grow:2.1}
+.cal img{position:absolute;inset:0;height:100%;object-position:var(--p,50%) 50%}
+.cal a::after{content:"";position:absolute;inset:0;background:linear-gradient(#1c1230b8,#1c123018 45%,#1c1230d9)}
+.cal span{position:absolute;z-index:1;left:10px;top:12px;font-weight:700;font-size:1rem;line-height:1.2}.cal b{display:block;font:400 clamp(38px,4.3vw,5rem)/1.1 Anton,Impact,sans-serif}
+.cal .hi b{color:#ffd23f}.cal i{position:absolute;z-index:1;left:10px;right:6px;bottom:12px;font:700 clamp(14px,1.25vw,1.0625rem)/1.2 Figtree,system-ui,sans-serif}
+.v{--c:#8fb53f}.s{--c:#35a9bd}
+@media(max-width:900px){.cal i{font-size:1rem}.cal{overflow-x:auto;scroll-snap-type:x proximity;padding-inline:16px;scroll-padding-inline:16px;height:300px;gap:8px}.cal a,.cal:not(:hover,:focus-within) .hi{flex:0 0 150px}.cal .hi{flex-basis:210px!important}.cal a{scroll-snap-align:start}.cal b{font-size:3.375rem}}
+.key{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:16px;font-size:0.9375rem}.key span::before{content:"";display:inline-block;width:15px;height:15px;border-radius:4px;background:var(--c);margin-right:8px;vertical-align:-2px}
+@media(max-width:900px){.cal i{font-size:1rem}.cal{grid-template-columns:repeat(7,minmax(0,1fr))}.cal a{min-height:66px;padding:8px 4px;text-align:center}.cal i{display:none}.cal b{font-size:1.5rem;margin-bottom:0}}
+</style>
+<section class="glance"><div class="w"><h2>13 Tage, ein Abenteuer</h2></div><div class="cal" id="cal"></div>
+<div class="w"><div class="key"><span style="--c:#8fb53f">2 Nächte Stellenbosch</span><span style="--c:#35a9bd">9 Nächte Mossel Bay</span><span style="--c:#ffd23f">Gelbes Datum: fest gebucht</span></div></div></section>
+
+<style>
+.start{background:var(--lilac)}.start .w{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;padding-block:40px}
+.start h3{margin:4px 0 8px}
+.vin{--h:max(300px,44vw);--r:3.536;--x:.44}.vin h2{font-size:17.6vw;top:calc(var(--h)*.43 - 16.7vw);color:#2c1b48}.chap{padding-block:clamp(44px,4.4vw,110px) clamp(64px,5.6vw,140px)}
+.intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-bottom:32px}.intro p{font-size:1.1875rem}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.gal img{height:max(220px,22vw)}
+.big{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(2,max(170px,min(24vw,41svh)));gap:8px}.big img{height:100%}.big>:first-child{grid-row:span 2}
+.home{display:flex;flex-wrap:wrap;gap:16px 48px;margin-top:22px;justify-content:space-between;align-items:start}
+.home>div{flex:1 1 380px}.home h3{margin-bottom:8px}
+.fact{list-style:none;margin:0;padding:0;flex:1 1 300px}.fact li{padding:9px 0;border-bottom:1px solid var(--line)}.fact b{font:400 1.5rem/1.2 Anton,Impact,sans-serif}
+.btn{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+.split{display:grid;grid-template-columns:1.35fr 1fr;background:#5a1f35;color:#fff}.split .pics{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:minmax(max(300px,30vw),1fr) auto;gap:0}
+.split .pics{overflow:hidden}.split .pics img{height:100%}.split .pics img:first-child{grid-column:1/-1}.split .pics img+img{grid-column:1/-1;height:max(220px,15vw)}
+.split .t{padding:clamp(28px,5vw,72px) max(16px,5vw);align-self:center}.split p{margin-top:14px}.split a,.split .day,.saf a,.saf .day{color:#a8dcf5}
+@media(max-width:760px){.start .w,.intro,.split{grid-template-columns:minmax(0,1fr)}.start .w{gap:26px}.split .pics{grid-template-rows:auto}.split .pics img:first-child{height:270px}.split .pics img+img{height:170px}.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.gal>*{flex:0 0 82%;scroll-snap-align:start}.gal img{height:250px}.big{grid-template:230px 150px/1fr 1fr}.big>:first-child{grid-row:auto;grid-column:span 2}}
+</style>
+<section class="start" id="d27"><div class="w">
+<div><div class="day">Mittwoch, 27. Januar</div><h3>Koffer zu, Winter aus</h3><p>Abflug Richtung Süden. Die Flüge hat jeder individuell gebucht.</p></div>
+<div id="d28"><div class="day">Donnerstag, 28. Januar</div><h3>Ankommen in Stellenbosch</h3><p>Mietwagen übernehmen (schon gebucht), Haus beziehen, erster Sprung in den Pool. Abends geht es direkt schick essen.</p></div>
+</div></section>
+
+<section id="d29"><div class="scene vin"><img src="vineyard.jpg" alt="Weinberge vor den Bergen bei Stellenbosch"><h2>Stellenbosch</h2><img src="vineyard-cut.webp" alt=""></div>
+<div class="w chap"><div class="intro"><div><div class="day">28. bis 30. Januar</div><h2>Weinberge vor der Haustür</h2></div>
+<p>Zwei Nächte zum Ankommen. Der Freitag, 29. Januar, ist frei: durch die Altstadt bummeln, Weingüter entdecken oder einfach am Pool bleiben.</p></div>
+<div class="gal"><img src="st-pool.jpg" alt="Pool und Innenhof des Hauses"><img src="st-braai.jpg" alt="Überdachte Terrasse mit gemauertem Braai"><img src="st-living.jpg" alt="Wohnzimmer mit hoher Decke und Kamin"></div>
+<div class="home"><div><h3>Unser Haus in Stellenbosch</h3><p>Hohe Decken, große Sofas, privater Pool und eine überdachte Terrasse mit eingebautem Braai, dem südafrikanischen Grill. Das historische Zentrum liegt in der Nähe.</p><a class="btn" href="https://www.airbnb.de/rooms/18452567?adults=6&amp;check_in=2027-01-28&amp;check_out=2027-01-30">Haus auf Airbnb ansehen</a></div>
+<ul class="fact"><li><b>3</b> Schlafzimmer mit 4 Betten</li><li><b>2</b> Badezimmer</li><li>Check-in <b>28.01.</b>, Check-out <b>30.01.</b></li></ul></div></div></section>
+
+<section class="split" id="rust"><div class="pics"><img src="rust.jpg" alt="Gedeckte Tische vor dem Restaurant Rust en Vrede am Abend"><img src="dish.jpg" alt="Angerichteter Hauptgang"></div>
+<div class="t"><div class="day">Donnerstag, 28. Januar, abends</div><h2>Dinner im Rust en Vrede</h2><p>Der erste Abend wird gleich ein besonderer: ein Sechs-Gänge-Menü im historischen Weinkeller des Guts. Die Küche ist französisch geprägt, mit brasilianischen und italienischen Einflüssen.</p><p>Wer mag, nimmt die passende Weinbegleitung dazu.</p><p><a class="btn" href="https://rustenvrede.com/restaurant/">Zum Restaurant</a></p></div></section>
+
+<style>
+.drive{background:var(--sky);color:#241a38;overflow:hidden}.drive .w{padding-block:52px 34px;display:flex;flex-wrap:wrap;gap:8px 40px;justify-content:space-between;align-items:end}.drive .day{color:#241a38}.drive p{font-size:1.1875rem;max-width:40ch}
+.road{position:relative;height:104px;background:#2a2438}.road::before{content:"";position:absolute;inset:49px 0 auto;height:7px;background:repeating-linear-gradient(90deg,#ffd23f 0 46px,#0000 46px 86px)}
+.road span{position:absolute;top:10px;color:#fff;font-weight:700;font-size:0.9375rem}.road span:first-child{left:max(16px,4vw)}.road span:nth-child(2){right:max(16px,4vw)}
+.road svg{position:absolute;bottom:16px;left:44%;width:132px}
+@keyframes ride{from{left:-140px}to{left:102%}}@supports(animation-timeline:view()){.road{view-timeline:--road}.road svg{animation:ride linear both;animation-timeline:--road}}
+</style>
+<section class="drive" id="d30"><div class="w"><div><div class="day">Samstag, 30. Januar</div><h2>365 Kilometer Roadtrip</h2></div><p>Auf der N2 Richtung Garden Route, etwa viereinhalb Stunden reine Fahrzeit. Am Ende wartet das Meer.</p></div>
+<div class="road"><span>Stellenbosch</span><span>Mossel Bay</span><svg viewBox="0 0 132 66" aria-hidden="true"><path d="M24 12 30 3h50l5 9z" fill="#8a5a34"/><path d="M34 3v9M50 3v9M66 3v9" stroke="#5d3a20" stroke-width="3"/><path d="M4 52V32q0-5 5-6l8-1 7-13h62l17 15 20 4q5 1 5 7v14z" fill="#fff6e8"/><path d="M4 42h124v10H4z" fill="#35a9bd"/><path d="M27 16h23v12H21zM55 16h28l12 12H55z" fill="#2c1b48"/><path d="M58 18h9l-6 9h-3zM30 18h8l-6 9h-6z" fill="#7f6fa3"/><path d="M121 35h7v6h-7z" fill="#ffd23f"/><g fill="#15101f"><circle cx="31" cy="52" r="13"/><circle cx="102" cy="52" r="13"/></g><g fill="#c9c0d8"><circle cx="31" cy="52" r="5"/><circle cx="102" cy="52" r="5"/></g></svg></div></section>
+
+<style>.fill{padding-top:60px;text-align:center;overflow:hidden}.fill h2{font-size:min(20.6vw,48svh);line-height:1.1;white-space:nowrap;color:#0000;background:url(cliff.jpg) 40% 12%/cover;-webkit-background-clip:text;background-clip:text}
+@supports(animation-timeline:view()){@keyframes pan{from{background-position:40% 0}to{background-position:40% 75%}}.fill h2{animation:pan linear both;animation-timeline:view()}}</style>
+<div class="fill"><h2>Mossel Bay</h2></div>
+<section class="w chap" style="padding-top:24px"><div class="intro"><div><div class="day">30. Januar bis 8. Februar</div><h2>Penthouse mit Meerblick</h2></div><p>Neun Nächte über dem Indischen Ozean. Kaffee mit Blick aufs Wasser, dann in den eigenen Pool, abends Braai.</p></div>
+<div class="big"><img src="mb-view.jpg" alt="Offene Wohnterrasse mit Blick aufs Meer"><img src="mb-pool.jpg" alt="Privater Pool auf der Dachterrasse"><img src="mb-terrace.jpg" alt="Tisch mit sechs Stühlen auf der Terrasse über dem Meer"></div>
+<div class="home"><div><h3>The View, Pinnacle Point Estate</h3><p>Der Tisch auf der Terrasse hat genau sechs Stühle. Drinnen gibt es einen großen Wohn- und Essbereich mit Innen-Braai, und der Golfplatz liegt auf demselben Gelände.</p><a class="btn" href="https://www.airbnb.de/rooms/1771641109699387840">Penthouse auf Airbnb ansehen</a></div>
+<ul class="fact"><li><b>4</b> Schlafzimmer, jedes mit eigenem Bad</li><li><b>5</b> Betten: drei Doppelbetten und zwei Einzelbetten</li><li>Check-in <b>30.01.</b>, Check-out <b>08.02.</b></li></ul></div></section>
+
+<style>
+.saf{background:#2a2016;color:#fff}.lion{--h:max(440px,min(64vw,100svh - 58px));--r:1.4;--x:.46;--y:.12}.lion h2{font-size:37vw;top:calc(var(--h)*.405 - 33.2vw);color:#ffd23f}@media(min-width:760px){.lion h2{--f:min(27vw,48svh);font-size:var(--f);top:calc(var(--oy) + var(--ih)*.41 - var(--f)*.92)}}
+.saf .w{padding-block:40px 60px}.saf .intro{margin-bottom:28px}.saf .fact li{border-color:#6b573f}.saf .in2{display:grid;grid-template-columns:1fr;gap:8px}
+</style>
+<section class="saf" id="d31"><div class="scene lion"><img src="lion.jpg" alt="Löwe zwischen gelb blühenden Büschen in Botlierskop"><h2>Safari</h2><img src="lion-cut.webp" alt=""></div>
+<div class="w"><div class="intro"><div><div class="day">Sonntag, 31. Januar</div><h2>Zum Sundowner nach Botlierskop</h2></div><p>Mit dem Ranger im offenen Wagen durchs Reservat, bis die Sonne untergeht. Mit etwas Glück begegnen uns Löwen, Elefanten, Nashörner, Büffel, Giraffen, Geparde und Flusspferde.</p></div>
+<div class="gal"><img src="jeep.jpg" alt="Safariwagen fährt durch einen Fluss"><img src="elephant.jpg" alt="Elefant mit aufgestellten Ohren"><img src="rhinos.jpg" alt="Vier Nashörner beim Grasen"></div>
+<div class="home"><ul class="fact"><li><b>3,5</b> Stunden geführte Fahrt</li><li>Nachmittagsabfahrt laut Website um <b>15:00</b> Uhr</li><li>Snacks und Erfrischungsgetränke sind dabei</li></ul><div><h3>Mitnehmen</h3><p>Kamera, Fernglas, Sonnenschutz und eine Jacke, denn im offenen Wagen wird es nach Sonnenuntergang schnell frisch.</p><a class="btn" href="https://www.botlierskop.co.za/day-visitors/">Mehr über Botlierskop</a></div></div></div></section>
+
+<style>
+.opt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.opt .pop{height:auto}.opt img{height:max(270px,min(34vw,64svh))}.opt h3{font-size:clamp(30px,4vw,46px);margin:18px 0 8px}.opt .day{margin-top:10px}
+@media(max-width:700px){.opt{grid-template-columns:minmax(0,1fr)}}
+.bye{position:relative;color:#fff;background:#4b3a63 url(cliff.jpg) 50% 60%/cover}.bye .w{padding-block:clamp(110px,17vw,230px)}.bye h2{font-size:clamp(46px,9vw,max(124px,16svh))}.bye::before{content:"";position:absolute;inset:0;background:#2c1b48a0}.bye .w{position:relative}.bye .day{color:#a8dcf5}.bye p{margin-top:12px;font-size:1.1875rem}
+footer{font-size:0.875rem;color:var(--soft);padding-block:26px 40px}
+</style>
+<section class="w chap" id="frei"><div class="intro"><div><div class="day">1. bis 7. Februar</div><h2>Sieben Tage frei</h2></div><p>Ausschlafen, Strand, Pool, Braai: alles, worauf wir Lust haben. Zwei Ideen stehen schon auf der Liste. Beide sind optional, die Tage suchen wir gemeinsam aus.</p></div>
+<div class="opt"><article><img src="golf.jpg" alt="Abschlag über die Klippen am Pinnacle Point"><h3>Golf am Pinnacle Point</h3><p>18 Löcher, Par 72, hoch über dem Indischen Ozean. Sieben Löcher führen an den Klippen entlang, bei vier davon schlägt man über Fels und Meer.</p><div class="day">Optional, ca. 60 € pro Person</div><a class="btn" href="https://pinnaclepointestate.co.za/golf-club/">Zum Golfclub</a></article>
+<article><img src="canoe.jpg" alt="Kanu auf dem Touw River in Wilderness"><h3>Kanutour in Wilderness</h3><p>Den Touw River hinauf durch den Urwald, dann zu Fuß weiter über Holzstege bis zu einem Wasserfall, in dem man baden kann. Badesachen und Picknick einpacken.</p><div class="day">Optional, ca. 20 € pro Person</div><a class="btn" href="https://www.wesgro.co.za/travel/blog/chasing-waterfalls-kayaking-in-wilderness">So sieht die Tour aus</a></article></div></section>
+<section class="bye" id="d8"><div class="w"><div class="day">Montag, 8. Februar</div><h2>Ein letzter Blick aufs Meer</h2><p>Auschecken, Mietwagen zurückgeben und mit Sand in den Schuhen nach Hause fliegen.</p></div></section>
+</main>
+
+<main id="p-kosten" role="tabpanel" aria-labelledby="t-kosten" hidden>
+<style>
+.cost{padding-block:44px 60px}.sum{display:flex;flex-wrap:wrap;gap:14px 56px;align-items:end;background:var(--sky);color:#241a38;padding:clamp(26px,4vw,44px) clamp(28px,5vw,60px);margin:24px 0 40px;-webkit-mask:radial-gradient(circle 17px at 0 50%,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 17px at 100% 50%,#0000 98%,#000) 100% 0/51% 100% no-repeat;mask:radial-gradient(circle 17px at 0 50%,#0000 98%,#000) 0 0/51% 100% no-repeat,radial-gradient(circle 17px at 100% 50%,#0000 98%,#000) 100% 0/51% 100% no-repeat}
+.sum b{display:block;white-space:nowrap;font:400 clamp(58px,12vw,max(136px,7vw))/1.15 Anton,Impact,sans-serif;font-variant-numeric:tabular-nums}.sum{display:block!important}.sum .g{font-size:0.9375rem;margin-top:10px}.sum .g b{display:inline;font:inherit}.sum p{font-size:0.9375rem}
+@media(min-width:1100px){.cost{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 5vw;align-items:start}.cost>h2{grid-column:1/-1}.cost .sum{margin-top:32px}.sum b{font-size:7vw!important}.sum .g b{font-size:inherit!important}.cost .tabs{margin-top:32px}}.cost h3{margin:0 0 6px}.cost table{width:100%;border-collapse:collapse;margin-bottom:36px}.cost td,.cost th{padding:14px 8px 14px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.cost th{font-size:0.875rem;color:var(--soft);font-weight:500}
+.cost .n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;font-weight:700;padding-right:0;padding-left:10px}.cost small{display:block;color:var(--soft);font-size:0.875rem;font-weight:400}
+.cost label{display:flex;gap:12px;cursor:pointer;min-height:44px}.cost input{width:24px;height:24px;flex:none;accent-color:var(--link);margin:1px 0 0}
+</style>
+<div class="w cost"><h2>Was kostet der Trip?</h2>
+<div class="sum" aria-live="polite"><div>pro Person<b id="pp">852,50 €</b></div><div class="g"><span id="gl">für alle sechs</span>: <b id="all">5.115,00 €</b></div><p id="st"></p></div>
+<div class="tabs"><h3>Fest eingeplant</h3>
+<table><thead><tr><th>Posten</th><th class="n">Pro Person</th></tr></thead><tbody>
+<tr><td>Haus in Stellenbosch<small>2 Nächte, gebucht</small></td><td class="n">82,67 €</td></tr>
+<tr><td>Penthouse in Mossel Bay<small>9 Nächte, gebucht. Zu siebt wären es 511 € pro Person gewesen, jetzt sind wir sechs.</small></td><td class="n">595,83 €</td></tr>
+<tr><td>Dinner im Rust en Vrede<small>28.01., gebucht, noch kostenlos stornierbar</small></td><td class="n">78 €</td></tr>
+<tr><td>Sundowner-Safari<small>31.01., gebucht</small></td><td class="n">96 €</td></tr></tbody></table>
+<h3>Optional</h3><p>Häkchen setzen, dann rechnet die Summe oben mit.</p>
+<table><thead><tr><th>Extra</th><th class="n">Pro Person</th></tr></thead><tbody id="ex">
+<tr><td><label><input type="checkbox" id="x-wein" value="67"><span>Weinbegleitung im Rust en Vrede</span></label></td><td class="n">67 €</td></tr>
+<tr><td><label><input type="checkbox" id="x-golf" value="60"><span>Golfrunde am Pinnacle Point</span></label></td><td class="n">ca. 60 €</td></tr>
+<tr><td><label><input type="checkbox" id="x-kanu" value="20"><span>Kanutour in Wilderness</span></label></td><td class="n">ca. 20 €</td></tr></tbody></table>
+<h3>Nicht in der Summe</h3>
+<table><tbody><tr><td>Flüge<small>27.01. bis 08.02.</small></td><td>individuell gebucht</td></tr><tr><td>Mietwagen<small>28.01. bis 08.02., gebucht</small></td><td>für vier Personen</td></tr></tbody></table></div></div>
+</main>
+<style>dialog{border:0;padding:0;background:none;max-width:min(94vw,1240px);max-height:92svh;color:#fff}dialog::backdrop{background:#150d26eb}dialog img{max-height:78svh;object-fit:contain}dialog p{padding:12px 0}dialog button{min-height:44px;padding:0 20px;border:0;background:#ffd23f;color:#241a38;font:700 1rem Figtree,system-ui,sans-serif;cursor:pointer}</style>
+<dialog id="lb"><img id="lbi" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt=""><p id="lbt"></p><button id="lbc">Schließen</button></dialog>
+<footer class="w">Fotos: Airbnb, Rust en Vrede, Botlierskop Private Game Reserve, Pinnacle Point Estate, Wesgro.</footer>
+
+<script type="module">
+{
+const $=i=>document.getElementById(i);
+const days=[['Mi',27,'Abflug','','d27','sunset',30],['Do',28,'Rust en Vrede','v hi','rust','rust',50],['Fr',29,'Stellen\u00adbosch','v','d29','vineyard',44],['Sa',30,'Roadtrip','s','d30','jeep',56],['So',31,'Safari','s hi','d31','lion',43],['Mo',1,'frei','s','frei','mb-pool',60],['Di',2,'frei','s','frei','golf',74],['Mi',3,'frei','s','frei','mb-view',8],['Do',4,'frei','s','frei','canoe',42],['Fr',5,'frei','s','frei','mb-terrace',40],['Sa',6,'frei','s','frei','cliff',88],['So',7,'frei','s','frei','mb-living',28],['Mo',8,'Heimflug','','d8','sunset',85]];
+$('cal').innerHTML=days.map(([w,d,t,c,h,p,x])=>`<a class="${c}" href="#${h}" style="--p:${x}%" aria-label="${w} ${d}.${d>9?'01':'02'}. ${t}"><img src="${p}.jpg" alt=""><span>${w}<b>${d}</b></span><i>${t}</i></a>`).join('');
+for(const m of document.querySelectorAll('.gal img,.big img,.opt img')){const b=document.createElement('button');b.className='pop';b.setAttribute('aria-label',m.alt+', vergrößern');m.replaceWith(b);b.append(m);b.onclick=()=>{$('lbi').src=m.src;$('lbi').alt=$('lbt').textContent=m.alt;$('lb').showModal()}}
+$('lbc').onclick=()=>$('lb').close();$('lb').onclick=e=>{if(e.target===$('lb'))$('lb').close()};
+const n=new Date(),left=Math.round((new Date(2027,0,27)-new Date(n.getFullYear(),n.getMonth(),n.getDate()))/864e5);
+$('cd').innerHTML=left>1?`noch<b>${left}</b>Tage bis zum Abflug`:left===1?'<b>Morgen</b>geht es los':left===0?'<b>Heute</b>geht es los':left>=-12?`<b>Tag ${1-left}</b>von 13`:'';
+const show=k=>{for(const t of['plan','kosten']){const on=t===k;$('p-'+t).hidden=!on;$('t-'+t).setAttribute('aria-selected',on);$('t-'+t).tabIndex=on?0:-1}};
+const route=()=>{const h=location.hash.slice(1);show(h==='kosten'?'kosten':'plan');if(h&&!['kosten','plan'].includes(h))$(h)?.scrollIntoView()};
+const pick=k=>{show(k);try{history.replaceState(null,'','#'+k)}catch{}const y=document.querySelector('header').offsetHeight;if(scrollY>y)scrollTo({top:y,behavior:'instant'})};
+for(const t of['plan','kosten']){$('t-'+t).onclick=()=>pick(t);$('t-'+t).onkeydown=e=>{if(/Arrow(Left|Right)/.test(e.key)){const o=t==='plan'?'kosten':'plan';pick(o);$('t-'+o).focus()}}}
+addEventListener('hashchange',route);route();
+const eur=v=>v.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' €';
+const boxes=[...document.querySelectorAll('#ex input')];
+const calc=()=>{const x=boxes.filter(b=>b.checked),s=x.reduce((a,b)=>a+ +b.value,0);$('pp').textContent=eur(852.5+s);$('all').textContent=eur((852.5+s)*6);$('gl').textContent=x.length?'wenn alle sechs mitmachen':'für alle sechs';$('st').textContent=(x.length?`Mit ${x.length} von 3 Extras`:'Ohne Extras')+', ohne Flüge und Mietwagen.'};
+boxes.forEach(b=>b.addEventListener('change',calc));calc();
+}
+</script></body></html>
